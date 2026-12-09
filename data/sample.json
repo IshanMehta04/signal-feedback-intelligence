@@ -1,0 +1,74 @@
+[
+  {
+    "source": "Support",
+    "text": "Export reports to CSV is missing; we have to copy rows manually."
+  },
+  {
+    "source": "Survey",
+    "text": "The dashboard is helpful, but we need weekly reports."
+  },
+  {
+    "source": "Support",
+    "text": "The dashboard report export failed twice today."
+  },
+  {
+    "source": "Interview",
+    "text": "A scheduled analytics report would save time."
+  },
+  {
+    "source": "Support",
+    "text": "The first time setup is confusing."
+  },
+  {
+    "source": "Survey",
+    "text": "The onboarding tutorial is helpful."
+  },
+  {
+    "source": "Interview",
+    "text": "Sign up and setup take too many steps."
+  },
+  {
+    "source": "Support",
+    "text": "The app is slow when loading a large list."
+  },
+  {
+    "source": "Survey",
+    "text": "Search speed is great for smaller lists."
+  },
+  {
+    "source": "Support",
+    "text": "Loading timeout on big workspaces is frustrating."
+  },
+  {
+    "source": "Interview",
+    "text": "We need a webhook integration for internal workflows."
+  },
+  {
+    "source": "Survey",
+    "text": "The API is useful, but Slack integration would help."
+  },
+  {
+    "source": "Support",
+    "text": "The sync integration is broken."
+  },
+  {
+    "source": "Interview",
+    "text": "Navigation is confusing when switching workspaces."
+  },
+  {
+    "source": "Survey",
+    "text": "The filter interface is easy to use."
+  },
+  {
+    "source": "Support",
+    "text": "Billing price is expensive for a small team."
+  },
+  {
+    "source": "Support",
+    "text": "A duplicate entry appears due to an error."
+  },
+  {
+    "source": "Survey",
+    "text": "Love the new workspace layout."
+  }
+]
