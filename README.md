@@ -45,12 +45,23 @@ flowchart LR
 
 ## Product decisions
 
-- A small, editable theme taxonomy makes decisions auditable instead of relying on opaque topic labels.
+- A small, fixed theme taxonomy makes decisions auditable instead of relying on opaque topic labels.
 - Feedback volume is a **proxy for reach**, not unique impacted customers. Impact, confidence and effort are explicit planning assumptions.
 - Source feedback always remains visible; the system recommends priorities but does not make roadmap commitments automatically.
 - No personal data is required for the demo. Reports contain synthetic records and proposed priorities, not real business outcomes.
 
-[Product requirements and validation plan](docs/PRD.md)
+## Product management case study and artifacts
+
+| Artifact | Purpose |
+| --- | --- |
+| [Case study](docs/CASE_STUDY.md) | Product narrative, evidence, tradeoffs and actual synthetic-data example |
+| [Product requirements](docs/PRD.md) | Objectives, user needs, scope and acceptance criteria |
+| [Discovery plan](docs/DISCOVERY.md) | Persona hypotheses, interview guide, alternatives and research risks |
+| [Roadmap and backlog](docs/ROADMAP.md) | Outcome-based sequencing, user stories and RICE example |
+| [Metrics and evaluation](docs/METRICS.md) | KPI definitions, proposed instrumentation, experiments and model evaluation |
+| [QA and release readiness](docs/QA.md) | Verified checks, pending tests, release gates and risk register |
+
+These artifacts distinguish implemented features, observed synthetic demo behavior, and proposed future validation. They do not claim real user interviews, production adoption or business impact.
 
 ## Limitations
 
